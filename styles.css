@@ -1,3 +1,7 @@
 body {
 	background-color: lightgreen;
+	font-family: "Century Gothic", Tahoma, sans-serif;
+}
+h1 {
+	/*font-family: "Times New Roman", Tahoma, sans-serif;*/
 }
