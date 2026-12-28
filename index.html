@@ -1,41 +1,52 @@
 <!DOCTYPE html>
 <html lang="en-US">
-	<head>
-		<meta charset="UTF-8">
-		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<title>Hello, World!</title>
-		<link rel="stylesheet" href="./css/styles.css">
-        <link rel="JavaScript" href="./javascript/testScripts.js">
-	</head>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Hello, World!</title>
+	<link rel="stylesheet" href="/css/styles.css">
+	<link rel="JavaScript" href="/javascript/testScripts.js">
+</head>
 
 	<!-- this is a comment -->
 
-	<body>
-		<header>
-			<h1>Hello, World! (a.k.a. h1)</h1>
-		</header>
-		<main>
-			<section>
-				<h2>h2 example</h2>
-				<h3>h3 example</h3>
-			</section>
+<body>
+	<header>
+		<h1>Hello, World! (a.k.a. h1)</h1>
+		<nav>
+			<a href="#links">Links</a>
+		</nav>
+	</header>
+	<main>
+		<section>
+			<h2>h2 example</h2>
+			<h3>h3 example</h3>
 			<h4>h4 example</h4>
 			<h5>h5 example</h5>
 			<h6>h6 example</h6>
-		</main>
+		</section>
+	</main>
+	<article class="card" id="intro">
+		<h2>Welcome?</h2>
 		<p>This is the first file in my new Git Repo.</p>
-		<p><b>This uses the "b" element.</b></p>
-		<p><i>This uses the "i" element.</i></p>
-		<p><em>This uses the "em" a.k.a. emphasis element. Not super clear on the difference between "i" and "em."</em></p>
-		<br>
-        <script type="text/javascript" src="./javascript/testScripts.js"></script>
-        <button onclick="myFunction()">Click here ye scallywag!</button>
+	</article>
+	<p style="color:red;"><b>This uses the "b" element.</b></p>
+	<p><i>This uses the "i" element.</i></p>
+	<p><em>This uses the "em" a.k.a. emphasis element. Not super clear on the difference between "i" and "em."</em></p>
+	<br>
+	<script type="text/javascript" src="./javascript/testScripts.js"></script>
+	<button onclick="myFunction()">Click here ye scallywag!</button>
+	<section id="links">
 		<h3>&#x2605; List of Useful Links &#x2605;</h3>
 		<ul>
-			<li><a href="https://www.some-natalie.dev/" target ="_blank">some-natalie.dev (Reference Website)</a></li>
-			<li><a href="https://html.spec.whatwg.org/" target="_blank">HTML Living Standard</a></li>
-			<li><a href="https://medium.com/@Oscar404/collecting-system-and-user-information-using-javascript-c78fe74efd02" target="_blank">Collecting System and User Information using JavaScript</a></li>
-			<li><a href="https://www.codelessgenie.com/blog/how-can-i-read-the-client-s-machine-computer-name-from-the-browser/" target="_blank">How to Read Client's Machine Name from Browser: Using JavaScript & ASP.NET – Is It Possible?</a></li>
+			<li><a href="https://www.some-natalie.dev/" target ="_blank" rel="noopener noreferrer">some-natalie.dev (Reference Website)</a></li>
+			<li><a href="https://html.spec.whatwg.org/" target="_blank" rel="noopener noreferrer">HTML Living Standard</a></li>
+			<li><a href="https://medium.com/@Oscar404/collecting-system-and-user-information-using-javascript-c78fe74efd02" target="_blank" rel="noopener noreferrer">Collecting System and User Information using JavaScript</a></li>
+			<li><a href="https://www.codelessgenie.com/blog/how-can-i-read-the-client-s-machine-computer-name-from-the-browser/" target="_blank" rel="noopener noreferrer">How to Read Client's Machine Name from Browser: Using JavaScript & ASP.NET – Is It Possible?</a></li>
+			<li><a href="https://medium.com/analytics-vidhya/how-to-create-a-readme-md-file-8fb2e8ce24e3" target="_blank" rel="noopener noreferrer">How to Create a README MD File</a></li>
+			<li><a href="https://finsweet.com/client-first/docs/sizes-and-rem" target="_blank" rel="noopener noreferrer">Sizes and rem</a></li>
 		</ul>
-	</body>
+	</section>
+	<footer>&copy; 2026 Luke Wagoner. Built with HTML & CSS.</footer>
+</body>
 </html>
